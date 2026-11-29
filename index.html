@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiger Fitness Club | Gym & Fitness Center </title>
+    <link href="./src/output.css" rel="stylesheet">
+    <link rel="shortcut icon" href="tiger-fitness-club-favicon-transparent.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+        <script src="src/script.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header fixed inset-x-0 top-0 z-40 text-[#F5EBDD]">
+        <nav class="mx-auto flex justify-between w-full max-w-7xl items-center gap-3 px-4 py-5 sm:px-6 lg:px-10">
+            <a href="index.html" class="inline-flex items-center">
+                <img src="Assets/Images/Home Page/Fierce Tiger Fitness Club Emblem.png" alt="logo" width="44" height="44" decoding="async"
+                    class="h-9 w-9 shrink-0 object-contain sm:h-11 sm:w-11">
+            </a>
+
+            <div class="hidden items-center gap-6 md:flex lg:gap-8">
+                <a href="index.html"
+                    class="border-b-2 border-gray-400 pb-1 font-semibold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gray-400">Home</a>
+                <a href="about.html"
+                    class="rounded-sm transition-colors hover:text-red-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gray-400">About</a>
+                <a href="service.html"
+                    class="rounded-sm transition-colors hover:text-red-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gray-400">Service</a>
+                <a href="contact.html"
+                    class="rounded-sm transition-colors hover:text-red-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gray-400">Contact</a>
+            </div>
+
+            <a href="contact.html"
+                class="shrink-0 rounded-full bg-gray-400 px-6 py-3 text-sm font-semibold text-black transition-colors hover:bg-red-500 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white md:inline-flex hidden ">Join
+                Now
+            </a>
+
+            <button id="menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false"
+                class="inline-flex items-center justify-center rounded-md p-2 text-[#F5EBDD] hover:text-red-500 focus:outline-none md:hidden">
+                <i id="menu-icon" class="fa-solid fa-bars text-2xl"></i>
+            </button>
+
+        </nav>
+
+        <div id="mobile-menu"
+            class="hidden border-t border-white/10  px-6 py-6 backdrop-blur-md md:hidden w-[50%] rounded-bl-2xl ml-auto bg-neutral-800">
+            <div class="flex flex-col gap-4">
+                <a href="index.html" class="border-l-2 border-red-500 pl-3 font-semibold text-white">Home</a>
+                <a href="about.html" class="pl-3 transition-colors hover:text-red-500">About</a>
+                <a href="service.html" class="pl-3 transition-colors hover:text-red-500">Service</a>
+                <a href="contact.html" class="pl-3 transition-colors hover:text-red-500">Contact</a>
+                <a href="contact.html"
+                    class="mt-2 inline-flex justify-center rounded-full bg-red-500 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-red-600">
+                    Join Now
+                </a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Hero Section Industry Standard -->
+        <section id="hero"
+            class="relative flex min-h-[650px] w-full items-center overflow-hidden bg-black pb-20 pt-36 text-white sm:min-h-[700px] sm:pb-24 sm:pt-40 lg:min-h-[730px]">
+
+
+            <img src="Assets/Images/Home Page/Hero.png" alt="heroImg"
+                class="cc-hero-photo absolute inset-0 h-full w-full object-cover" fetchpriority="high" width="1600"
+                height="900">
+
+
+            <div
+                class="hero-content relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center justify-center px-4 sm:px-6 md:items-start md:text-left lg:px-10">
+                <h1 class="max-w-2xl text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                    Live Your Best Life
+                </h1>
+                <p class="mt-3 max-w-xl text-center text-base text-gray-200 sm:text-lg md:text-left">
+                    At Power World Gyms, we believe that fitness is not just a destination; it's a journey towards a
+                    healthier
+                </p>
+                <a href="contact.html"
+                    class="my-4 rounded-[8px] bg-gray-400 px-3 py-[8px] text-[12px] font-semibold text-black transition-colors hover:bg-red-500 hover:text-white md:text-[15px]">
+                    Get Started
+                </a>
+
+                <div class="flex items-center gap-[10px] text-xl text-white">
+                    <a href="#" aria-label="Twitter" class="transition-colors hover:text-red-500">
+                        <i class="fa-brands fa-twitter"></i>
+                    </a>
+                    <a href="#" aria-label="Facebook" class="transition-colors hover:text-red-500">
+                        <i class="fa-brands fa-square-facebook"></i>
+                    </a>
+                    <a href="#" aria-label="Instagram" class="transition-colors hover:text-red-500">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 2nd Option -->
+        <!-- Hero Section -->
+        <!-- <section id="hero" class="bg-black">
+           
+            <div
+                class="relative mx-auto flex min-h-[550px] w-full max-w-7xl items-center overflow-hidden px-4 pb-20 pt-36 text-white sm:min-h-[620px] sm:px-12 lg:min-h-[680px]">
+                <img src="Assets/Images/Home Page/Hero.png" alt="heroImg"
+                    class="absolute inset-0 h-full w-full object-cover cc-hero-photo" fetchpriority="high">
+
+                
+                <div class="absolute inset-0 bg-black/40"></div>
+
+               
+                <div
+                    class="hero-content relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-10 flex flex-col justify-center items-center md:items-start md:text-left">
+                    <h1 class="max-w-2xl text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">Live Your
+                        Best
+                        Life</h1>
+                    <p class="max-w-xl text-base text-gray-200 sm:text-lg text-center md:text-left mt-3">At Power World
+                        Gyms, we believe that fitness is not just a destination; it's a journey towards a
+                        healthier
+                    </p>
+                    <a href="contact.html"
+                        class="bg-gray-400 hover:bg-red-500 hover:text-white transition-colors rounded-[8px] text-black px-3 py-[8px] my-4 text-[12px] md:text-[15px] font-semibold">Get
+                        Started</a>
+
+                    <div class="flex gap-[10px] items-center text-xl text-white">
+                        <a href="#" aria-label="Twitter" class="transition-colors hover:text-red-500">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="transition-colors hover:text-red-500"><i
+                                class="fa-brands fa-square-facebook"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="transition-colors hover:text-red-500"><i
+                                class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- History Section -->
+        <section id="history" class="bg-black px-8 py-8">
+            <div class="history-gym w-full max-w-7xl mx-auto">
+                <div class="grid grid-cols-2 sm:grid-cols-4 items-center justify-center text-center gap-6">
+                    <div class="card text-red-500">
+                        <h2 class="text-xl font-bold">5+</h2>
+                        <p class="text-[10px]">Years of Service</p>
+                    </div>
+                    <div class="card text-red-500">
+                        <h2 class="text-xl font-bold">10+</h2>
+                        <p class="text-[10px]">Certified Trainers</p>
+                    </div>
+                    <div class="card text-red-500">
+                        <h2 class="text-xl font-bold">786+</h2>
+                        <p class="text-[10px]">Happy Members</p>
+                    </div>
+                    <div class="card text-red-500">
+                        <h2 class="text-xl font-bold">95%</h2>
+                        <p class="text-[10px]">Customers Satisfaction</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section id="why-choose" class="bg-white px-4 py-16 sm:px-6 sm:py-24 lg:px-10">
+            <!-- max-w-5xl (1024px) + mx-auto poore section ko compact aur exact center me rakhega -->
+            <div class="mx-auto w-full max-w-7xl">
+
+                <!-- Heading (100% Center) -->
+                <div class="flex flex-col items-center text-center">
+                    <h2 class="text-3xl font-bold tracking-tight text-neutral-800 sm:text-4xl">
+                        Why Choose Us
+                    </h2>
+                    <p class="mt-3 max-w-xl text-sm leading-relaxed text-gray-500 sm:text-base">
+                        Exercise is defined as any physical activity that makes your muscles work and requires your body
+                        to burn calories.
+                    </p>
+                </div>
+
+                <!-- Bottom Content: Centered Grid -->
+                <div class="mt-14 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+
+                    <!-- Left Content (7 columns) -->
+                    <div class="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 lg:col-span-7">
+                        <!-- Content 1 -->
+                        <div class="flex items-start gap-3 sm:col-span-2 sm:mx-auto sm:max-w-sm">
+                            <img class="h-9 w-9 shrink-0 object-contain" src="Assets/Images/why-choose/Group 21.png"
+                                alt="">
+                            <div>
+                                <h3 class="text-base font-bold text-neutral-800">Improved Physical Health</h3>
+                                <p class="mt-1.5 text-xs leading-relaxed text-gray-500 sm:text-sm">
+                                    Regular exercise can lead to enhanced cardiovascular health, stronger muscles and
+                                    bones, improved flexibility, and increased endurance.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Content 2 -->
+                        <div class="flex items-start gap-3">
+                            <img class="h-9 w-9 shrink-0 object-contain" src="Assets/Images/why-choose/Group 24.png"
+                                alt="">
+                            <div>
+                                <h3 class="text-base font-bold text-neutral-800">Enhanced Mental Health</h3>
+                                <p class="mt-1.5 text-xs leading-relaxed text-gray-500 sm:text-sm">
+                                    Exercise releases endorphins, often referred to as the 'feel-good' hormones, which
+                                    can elevate mood and reduce feelings of stress.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Content 3 -->
+                        <div class="flex items-start gap-3">
+                            <img class="h-9 w-9 shrink-0 object-contain" src="Assets/Images/why-choose/Group 23.png"
+                                alt="">
+                            <div>
+                                <h3 class="text-base font-bold text-neutral-800">Increased Energy Levels</h3>
+                                <p class="mt-1.5 text-xs leading-relaxed text-gray-500 sm:text-sm">
+                                    Regular physical activity improves blood circulation and oxygen delivery to the
+                                    body, resulting in increased energy levels and reduced fatigue.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Content (5 columns - tightly balanced) -->
+                    <div class="mx-auto grid w-full max-w-md grid-cols-2 gap-3 lg:col-span-5 lg:max-w-none">
+                        <div class="flex flex-col gap-3">
+                            <img src="Assets/Images/why-choose/13.png"
+                                class="h-40 w-full rounded-2xl object-cover sm:h-44" alt="Battle ropes workout">
+                            <img src="Assets/Images/why-choose/half.png"
+                                class="h-40 w-full rounded-2xl object-cover sm:h-44" alt="Modern gym interior">
+                        </div>
+                        <div>
+                            <img src="Assets/Images/why-choose/Full.png" alt="Gym training equipment"
+                                class="h-[332px] w-full rounded-2xl object-cover sm:h-[364px]">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Coaches -->
+        <section class="bg-white px-4 py-16 sm:px-6 sm:py-24 lg:px-10">
+            <div class="coach-section w-full max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 items-center gap-10 md:grid-cols-12 lg:gap-16 justify-center">
+
+                    <!-- Left Side: 2 Asymmetric Images (1 Narrow + 1 Wide) -->
+                    <div class="coach-image flex items-stretch gap-4 md:col-span-6 mx-auto">
+                        <img src="Assets/Images/coach/Rectangle 34.png" alt="Female coach"
+                            class="h-60 w-[36%]  sm:h-80 sm:w-[40%]">
+                        <img src="Assets/Images/coach/Rectangle 35.png" alt="Male coach"
+                            class="h-60 w-[58%]  sm:h-80 sm:w-[60%]">
+                    </div>
+
+                    <!-- Right Side: Text Content -->
+                    <div class="flex flex-col items-center md:items-start md:col-span-6 md:text-left">
+                        <p class="text-sm font-medium text-[#908a8a] sm:text-base">Are you looking for a Mentor</p>
+                        <h2 class="mt-2 text-3xl font-extrabold tracking-tight text-neutral-800 sm:text-4xl">Coaches
+                        </h2>
+                        <p
+                            class="mt-4 max-w-lg text-sm leading-relaxed text-[#908a8a] text-center sm:text-left sm:text-base">
+                            Stronger version of yourself We are dedicated to empowering you on this transforming journey
+                            with
+                            our state-of-the-art facilities, regardless of your fitness level or goals.</p>
+                        <a href="about.html"
+                            class="mt-7 inline-flex items-center justify-center rounded-lg bg-neutral-800 px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-red-500">Explore
+                            More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trainers -->
+        <section id="trainers" class="bg-white px-4 sm:px-6 lg:px-10 mb-4">
+            <div class="mx-auto w-full max-w-7xl">
+
+                <!-- Heading (100% Center) -->
+                <div class="flex flex-col items-center text-center">
+                    <h2 class="text-3xl font-bold tracking-tight text-neutral-800 sm:text-4xl">
+                        Meet Our Trainers
+                    </h2>
+                    <p class="mt-3 max-w-xl text-sm leading-relaxed text-gray-500 sm:text-base">
+                        Exercise is defined as any physical activity that makes your muscles work and requires your body
+                        to burn calories.
+                    </p>
+                </div>
+                <!-- Bottom Content: Centered Grid -->
+                <div class="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-5">
+                    <div class="overflow-hidden rounded-xl">
+                        <img src="Assets/Images/trainerSection/Frame.png" alt="Trainer 1"
+                            class="h-64 w-full object-cover sm:h-72">
+                    </div>
+                    <div class="overflow-hidden rounded-xl sm:col-span-3">
+                        <img src="Assets/Images/trainerSection/Frame (1).png" alt="Trainer 2"
+                            class="h-64 w-full object-cover sm:h-72">
+                    </div>
+                    <div class="overflow-hidden rounded-xl">
+                        <img src="Assets/Images/trainerSection/Frame (2).png" alt="Trainer 3"
+                            class="h-64 w-full object-cover sm:h-72">
+                    </div>
+                    <div class="overflow-hidden rounded-xl sm:col-span-2">
+                        <img src="Assets/Images/trainerSection/Frame (3).png" alt="Trainer 4"
+                            class="h-64 w-full object-cover sm:h-72">
+                    </div>
+                    <div class="overflow-hidden rounded-xl">
+                        <img src="Assets/Images/trainerSection/Frame (4).png" alt="Trainer 5"
+                            class="h-64 w-full object-cover sm:h-72">
+                    </div>
+                    <div class="overflow-hidden rounded-xl sm:col-span-2">
+                        <img src="Assets/Images/trainerSection/Frame (5).png" alt="Traniner 6"
+                            class="h-64 w-full object-cover sm:h-72">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plan Section -->
+        <section id="plans" class="bg-white px-4 sm:px-6 lg:px-10 my-8">
+            <div class="mx-auto w-full max-w-7xl">
+                <div class="flex flex-col justify-center items-center  sm:justify-between sm:flex-row">
+                    <div class="flex flex-col items-center sm:items-start">
+                        <p class="text-gray-500 text-[13px] lg:text-sm font-semibold">Pricing Plan</p>
+                        <h2 class="text-neutral-800 font-extrabold text-lg sm:text-2xl lg:text-3xl">JOIN TODAY</h2>
+                    </div>
+                    <div
+                        class="flex justify-center items-center text-center gap-2 bg-white shadow-2xl px-2 py-1 rounded-lg border-black">
+                        <button class="text-[10px] px-2 py-1 rounded-2xl font-semibold cursor-pointer">Monthly</button>
+                        <button
+                            class="text-[10px] bg-black text-white px-3 py-1 rounded-lg font-semibold cursor-pointer">Yearly</button>
+                    </div>
+                </div>
+
+                <!-- Plan Div -->
+                <div class="card-container mt-4 px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Card-1 -->
+                    <div
+                        class="flex flex-col justify-between rounded-2xl bg-white p-7 shadow-[0_10px_30px_rgba(0,0,0,0.07)]">
+                        <div>
+                            <p class="text-gray-500 text-[12px] font-semibold mb-2">Beginner Plan</p>
+                            <h3 class="text-gray-600 font-extrabold text-2xl mb-2">RS.2000 <span
+                                    class="text-xs font-semibold text-neutral-400">/ Month</span></h3>
+                            <p class="text-gray-500 text-[11px] mb-5">
+                                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis iste eveniet magnam eos
+                            </p>
+                            <ul class="mt-6 space-y-3">
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button
+                            class="mt-10 w-full cursor-pointer rounded-xl bg-neutral-900 py-3 text-xs font-semibold text-white transition hover:bg-neutral-800">
+                            Choose Plan
+                        </button>
+                    </div>
+
+                    <!-- Card 2: Featured Dark Card -->
+                    <div
+                        class="flex flex-col justify-between rounded-2xl bg-neutral-900 p-7 shadow-[0_10px_30px_rgba(0,0,0,0.15)]">
+                        <div>
+                            <p class="text-xs font-bold text-white">Premium Plan</p>
+                            <h3 class="mt-2 text-3xl font-extrabold text-white">
+                                Rs.3000 <span class="text-xs font-bold text-gray-300">/ Month</span>
+                            </h3>
+                            <p class="mt-3 text-xs leading-relaxed text-gray-400">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                                incididunt
+                            </p>
+
+                            <ul class="mt-6 space-y-3">
+                                <li class="flex items-center gap-2.5 text-xs text-gray-200">
+                                    <i class="fa-solid fa-circle-check text-sm text-white"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-200">
+                                    <i class="fa-solid fa-circle-check text-sm text-white"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-200">
+                                    <i class="fa-solid fa-circle-check text-sm text-white"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-200">
+                                    <i class="fa-solid fa-circle-check text-sm text-white"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-200">
+                                    <i class="fa-solid fa-circle-check text-sm text-white"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <button
+                            class="mt-10 w-full cursor-pointer rounded-xl bg-white py-3 text-xs font-semibold text-neutral-900 transition hover:bg-gray-100">
+                            Choose Plan
+                        </button>
+                    </div>
+
+                    <!-- Card-3 -->
+                    <div
+                        class="flex flex-col justify-between rounded-2xl bg-white p-7 shadow-[0_10px_30px_rgba(0,0,0,0.07)]">
+                        <div>
+                            <p class="text-gray-500 text-[12px] font-semibold mb-2">Beginner Plan</p>
+                            <h3 class="text-gray-600 font-extrabold text-2xl mb-2">RS.2000 <span
+                                    class="text-xs font-semibold text-neutral-400">/ Month</span></h3>
+                            <p class="text-gray-500 text-[11px] mb-5">
+                                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis iste eveniet magnam eos
+                            </p>
+                            <ul class="mt-6 space-y-3">
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                                <li class="flex items-center gap-2.5 text-xs text-gray-500">
+                                    <i class="fa-solid fa-circle-check text-sm text-gray-500"></i>
+                                    <span>Lorem ipsum dolor sit amet,</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <button
+                            class="mt-10 w-full cursor-pointer rounded-xl bg-neutral-900 py-3 text-xs font-semibold text-white transition hover:bg-neutral-800">
+                            Choose Plan
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Opinion Section -->
+        <section id="reviews" class="bg-white px-4 sm:px-6 lg:px-10 my-8">
+            <div class="w-full max-w-7xl mx-auto">
+                <!-- Heading -->
+                <div class="flex flex-col sm:flex-row justify-center sm:justify-between items-center ">
+                    <div class="flex flex-col items-center sm:items-start">
+                        <p class="text-[10px] sm:text-sm lg:text-lg text-gray-500">Reviews</p>
+                        <h3 class="text-neutral-800 text-sm sm:text-lg font-extrabold">YOUR OPINIONS</h3>
+                    </div>
+                    <div>
+                        <button
+                            class="bg-black text-white font-bold text-[10px] sm:text-[13px] px-2 py-1 rounded-lg cursor-pointer transition-colors">+
+                            Your Opinions</button>
+                    </div>
+                </div>
+
+                <!-- Reviews -->
+                <div class="mt-5 flex flex-col sm:flex-row justify-center sm:items-center sm:justify-between gap-5">
+                    <div
+                        class="relative flex gap-2 items-center justify-center -space-x-3 sm:block sm:h-[230px] sm:w-[260px] sm:shrink-0 sm:space-x-0">
+                        <img src="Assets/Images/opinion/Ellipse 7.png" alt="1"
+                            class="object-cover overflow-hidden rounded-full h-[50px] sm:h-[100px] sm:absolute">
+                        <img src="Assets/Images/opinion/Ellipse 9 (1).png" alt="1"
+                            class="object-cover overflow-hidden rounded-full h-[50px] sm:h-[80px] sm:absolute sm:top-[22px] sm:left-[100px]">
+                        <img src="Assets/Images/opinion/Ellipse 8.png" alt="1"
+                            class="object-cover overflow-hidden rounded-full h-[50px] sm:h-[120px] sm:absolute sm:top-[85px] sm:left-[30px]">
+                        <img src="Assets/Images/opinion/Ellipse 6.png" alt="1"
+                            class="object-cover overflow-hidden rounded-full h-[50px] sm:h-[100px] sm:absolute sm:top-[85px] sm:left-[130px]">
+                    </div>
+
+
+                    <div class="w-full sm:max-w-3xl">
+                        <div class="grid gap-4 grid-cols-1 sm:grid-cols-2">
+                            <article class="flex flex-col shadow-2xl rounded-2xl p-4">
+                                <h3 class="text-base font-bold text-neutral-800">Sadun Dilshan</h3>
+                                <ul class="mt-2 flex gap-2 list-none text-xs text-neutral-700">
+                                    <li><i class="fa-solid fa-star"></i></li>
+                                    <li><i class="fa-solid fa-star"></i></li>
+                                    <li><i class="fa-solid fa-star"></i></li>
+                                    <li><i class="fa-solid fa-star"></i>
+                                    </li>
+                                    <li>
+                                        <i class="fa-regular fa-star"></i>
+                                    </li>
+
+                                </ul>
+                                <p class="mt-4 text-xs leading-relaxed text-gray-500">Lorem ipsum dolor sit amet
+                                    consectetur adipisicing elit. Earum perferendis a tempora minima nulla deserunt
+                                    saepe harum. Officia, porro itaque.</p>
+                            </article>
+                            <article class="flex flex-col shadow-2xl rounded-2xl p-4">
+                                <h3 class="text-base font-bold text-neutral-800">Sadun Dilshan</h3>
+                                <ul class="mt-2 flex gap-2 list-none text-xs text-neutral-700">
+                                    <li><i class="fa-solid fa-star"></i></li>
+                                    <li><i class="fa-solid fa-star"></i></li>
+                                    <li><i class="fa-solid fa-star"></i></li>
+                                    <li><i class="fa-solid fa-star"></i>
+                                    </li>
+                                    <li>
+                                        <i class="fa-regular fa-star"></i>
+                                    </li>
+
+                                </ul>
+                                <p class="mt-4 text-xs leading-relaxed text-gray-500">Lorem ipsum dolor sit amet
+                                    consectetur adipisicing elit. Earum perferendis a tempora minima nulla deserunt
+                                    saepe harum. Officia, porro itaque.</p>
+                            </article>
+                        </div>
+
+                        <!-- Navigation Arrows -->
+                        <div class="mt-5 flex items-center gap-3">
+                            <button aria-label="Previous Review"
+                                class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-neutral-800 text-xs text-white transition hover:bg-black">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <button aria-label="Next Review"
+                                class="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-neutral-400 bg-white text-xs text-neutral-700 transition hover:bg-gray-100">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call Section -->
+        <section id="call" class="relative flex min-h-[300px] w-full items-center overflow-hidden py-16">
+            <img src="Assets/Images/contact/Frame 34.png" alt="bg" class="absolute inset-0 h-full w-full object-cover">
+            <div class="relative z-10 w-full mx-auto max-w-7xl px-4 text-white sm:px-6 lg:px-10">
+                <div class="flex flex-col gap-3.5 justify-center items-center ">
+                    <p class="font-semibold">Call Us Now</p>
+                    <a href="tel:+919829166724" class="text-xl font-bold hover:text-red-500 transition-colors">+91 00000 00000</a>
+                </div>
+            </div>
+        </section>
+
+        
+        
+    </main>
+    <footer id="footer" class="bg-white px-4 sm:px-6 lg:px-10 my-5">
+        <!-- Footer Section -->
+            <div class="mx-auto w-full max-w-7xl">
+                <div class="grid items-center justify-center grid-cols-2 sm:grid-cols-3 md:grid-cols-5">
+                    <div class="px-5">
+                        <img src="Assets/Images/Home Page/Fierce Tiger Fitness Club Emblem.png" alt="logo" class="mb-6">
+                        <p class="text-[12px] text-gray-500 font-semibold">&copy; 2026 by Tiger Fitness Club</p>
+                        <p class="text-gray-400 font-semibold text-[11px] mt-2">tigerfitness@gmail.com</p>
+                        <div class="flex gap-3 mt-3">
+                            <a href="">
+                                <i class="fa-brands fa-square-facebook"></i>
+                            </a>
+                            <a href="">
+                                <i class="fa-brands fa-twitter"></i>
+                            </a>
+                            <a href="">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-2 px-5 mt-3">
+                        <h3 class="text-[12px] font-bold mb-1">Quick Links</h3>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Home</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">About Us</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Services</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Contact</a>
+                    </div>
+                    <div class="flex flex-col gap-2 px-5 mt-3">
+                        <h3 class="text-[12px] font-bold mb-1">Branches</h3>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Home</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">About Us</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Services</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Contact</a>
+                    </div>
+                    <div class="flex flex-col gap-2 px-5 mt-4">
+                        <h3 class="text-[12px] font-bold mb-1">Roles</h3>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Home</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">About Us</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Services</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Contact</a>
+                    </div>
+                    <div class="flex flex-col gap-2 px-5 mt-4">
+                        <h3 class="text-[12px] font-bold mb-1">Opportunities</h3>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Home</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">About Us</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Services</a>
+                        <a href="" class="text-gray-500
+                         text-xs hover:underline">Contact</a>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5 border-t-1 border-gray-400">
+                    <p class="mx-7 text-[10px] sm:text-[12px] lg:text-[14px] text-gray-500 font-semibold pt-2">© 2025 by Chamith Fitness Gyms. All rights reserved. Powered and secured by Orionwave-Team</p>
+                </div>
+            </div>
+    </footer>
+</body>
+
+</html>
